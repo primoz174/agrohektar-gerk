@@ -1,0 +1,8 @@
+.venv/
+*.zip
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.pdf
